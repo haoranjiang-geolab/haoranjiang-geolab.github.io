@@ -14,3 +14,18 @@ h1{display:flex;align-items:center;gap:10px;color:var(--teal);font:italic 600 36
 
 /* Academic profile links and citation separators */
 .researchgate{background:#00a998}.social .researchmap{background:white;border:1px solid var(--line)}.social .researchmap img{display:block;width:24px;height:24px;object-fit:contain}.author-amp{font-family:Arial,Helvetica,sans-serif;font-style:normal;font-weight:400}.reviewer-list{padding-left:22px;margin:0}.reviewer-list li{margin-bottom:8px}
+
+/* About biography and news entries */
+main > .lead:has(+ p) { max-width: none; }
+main > .lead:has(+ p), main > .lead + p, main > .lead + p + p {
+  text-wrap: pretty;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  hyphenate-limit-chars: 8 4 3;
+}
+@media (min-width: 761px) {
+  main > .lead:has(+ p), main > .lead + p, main > .lead + p + p {
+    text-align: justify;
+  }
+}
+.news-item p { text-wrap: balance; }
