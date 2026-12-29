@@ -28,4 +28,12 @@ main > .lead:has(+ p), main > .lead + p, main > .lead + p + p {
     text-align: justify;
   }
 }
-.news-item p { text-wrap: balance; }
+.news-item p {
+  text-wrap: wrap;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  hyphenate-limit-chars: 8 4 3;
+}
+@media (min-width: 761px) {
+  .news-item p { text-align: justify; text-align-last: left; }
+}
